@@ -1,6 +1,6 @@
 # 👗 Fashion MNIST CNN Classifier
 
-A deep learning web application that classifies fashion items into 10 categories using a **Convolutional Neural Network (CNN)** trained on the [Fashion MNIST dataset](https://github.com/zalandoresearch/fashion-mnist). Built with TensorFlow and deployed via Streamlit.
+A deep learning web application that classifies fashion items into 10 categories using a **Convolutional Neural Network (CNN)** trained on the [Fashion MNIST dataset](https://rohannp02y.github.io). Built with TensorFlow and deployed via Streamlit.
 
 ---
 
@@ -62,7 +62,7 @@ The CNN model was trained on Fashion MNIST (60,000 training images, 10,000 test 
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/rohannp02y/Fashion_Mnist_CNN_Classifier.git
+git clone https://rohannp02y.github.io
 cd fashion-mnist-classifier
 ```
 
@@ -115,7 +115,7 @@ The app will open in your browser at `http://localhost:8501`
 - 70,000 grayscale images (28×28 pixels)  
 - 10 fashion categories  
 - Drop-in replacement for the original MNIST dataset  
-- [Dataset GitHub →](https://github.com/zalandoresearch/fashion-mnist)
+- [Dataset GitHub →](https://rohannp02y.github.io)
 
 ---
 
@@ -134,4 +134,4 @@ This project is open source and available under the [MIT License](LICENSE).
 ## 👤 Author
 
 **Your Name**  
-- GitHub: [@rohannp02y](https://github.com/rohannp02y)
+- GitHub: [@rohannp02y](https://rohannp02y.github.io)
